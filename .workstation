@@ -1,0 +1,10 @@
+{
+  "name": "Shiori",
+  "kind": "app",
+  "stack": ["React", "Radix", "Hono"],
+  "owner": "nyaridev",
+  "status": "prototyping",
+  "description": "Agent-written wiki host: a deck of project wikis with per-wiki themes and comment-only pages.",
+  "tags": ["public", "wiki", "agents"],
+  "notes": "Genshin-style character cards; `pnpm shiori` CLI. Was Loredeck."
+}
