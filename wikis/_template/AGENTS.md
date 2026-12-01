@@ -560,7 +560,7 @@ code and data first. `pnpm shiori journal {{id}}` lists what's waiting.
 When the wiki is in git, every page has a History (from "Updated …" under its title): each commit that changed it,
 what it changed, and the page as it was then. The home page shows the repo. Commit messages are what people read
 there, so write them for people: `Goals: move the demo to July`, not `update goals.md`. One change per commit reads
-best. Commit only when the owner asks.
+best. After a change, run `pnpm shiori check` and commit without asking; push only when the owner asks.
 
 ## Comments
 
